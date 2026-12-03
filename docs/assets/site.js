@@ -158,7 +158,7 @@ function initAttendanceForm() {
   const form = $("#attendance-form");
   if (!form) return;
 
-  const API_URL = "https://80ac-240b-c020-610-cb1d-98e7-c452-fb2e-2ea4.ngrok-free.app/api/v1/attendances";
+  const API_URL = "https://1bd9-240a-61-22c0-c810-e43e-7859-2395-a159.ngrok-free.app/api/v1/attendances";
 
   const { year, subject, className } = getParams();
   const lessonCode =
